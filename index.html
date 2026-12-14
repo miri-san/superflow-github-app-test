@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!--
+  TEST PAGE. Fernwick is a made-up company. This page has planted mistakes
+  (spelling, grammar, broken links, missing alt text and more) for testing
+  Superflow's site checks. The answer key is in README.md.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernwick | Plant Delivery Servise</title>
+  <style>
+    :root { --green: #3f7d4e; --dark: #1f2a22; --cream: #f7f4ec; --muted: #6b766d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--dark); background: var(--cream); line-height: 1.6; }
+    a { color: var(--green); }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 6vw; }
+    .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: .5px; }
+    nav a { margin-left: 22px; text-decoration: none; color: var(--dark); font-family: Arial, sans-serif; font-size: .95rem; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; padding: 60px 6vw 80px; }
+    .hero h1 { font-size: 3rem; line-height: 1.1; margin: 0 0 16px; }
+    .hero p { font-size: 1.15rem; color: var(--muted); max-width: 34rem; }
+    .btn { display: inline-block; background: var(--green); color: #fff; padding: 14px 26px; border-radius: 6px; text-decoration: none; font-family: Arial, sans-serif; margin-top: 12px; }
+    .hero-img { width: 100%; aspect-ratio: 4 / 3; background: #dfe9df; border-radius: 12px; object-fit: cover; }
+    section { padding: 60px 6vw; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .card { background: #fff; padding: 26px; border-radius: 10px; }
+    .card img { width: 56px; height: 56px; }
+    .pricing { background: #fff; }
+    .plan { border: 2px solid var(--green); border-radius: 12px; padding: 30px; max-width: 420px; }
+    .plan .price { font-size: 2.4rem; font-weight: bold; }
+    .faint { color: #d6d9d3; }
+    form { display: flex; gap: 10px; margin-top: 16px; }
+    input { padding: 12px; border: 1px solid #ccc; border-radius: 6px; min-width: 260px; }
+    button { padding: 12px 20px; background: var(--dark); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+    footer { padding: 30px 6vw; font-family: Arial, sans-serif; font-size: .85rem; color: var(--muted); border-top: 1px solid #e2ded2; }
+    @media (max-width: 760px) { .hero, .features { grid-template-columns: 1fr; } .hero h1 { font-size: 2.2rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Fernwick</div>
+    <nav>
+      <a href="#features">How it Works</a>
+      <a href="about.html">about Us</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Welcom to Fernwick, your plants is our passion</h1>
+        <p>We delivers healthy, happy houseplants right to the the door of you're home. Every plant are hand-picked by our expert's and shipped in recycled packaging.</p>
+        <p>Plans start at just <strong>$19/month</strong>.</p>
+        <a class="btn" href="#">Get Started Today!!</a>
+      </div>
+      <img class="hero-img" src="images/hero-plant.png" alt="">
+    </div>
+
+    <section id="features">
+      <h4>Why people love us</h4>
+      <div class="features">
+        <div class="card">
+          <img src="images/leaf.svg">
+          <h3>Fresh From The Greenhouse</h3>
+          <p>Our plants arrive within 48 hours of leaving the greenhouse, so you will definately recieve them in perfect condition.</p>
+        </div>
+        <div class="card">
+          <img src="images/leaf.svg">
+          <h3>care guides included</h3>
+          <p>Each plant come with a seperate care card. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+        </div>
+        <div class="card">
+          <img src="images/leaf.svg">
+          <h3>Free Replacments</h3>
+          <p>If your plant dies in the first 30 days, we'll replace it. Its that simple, no questions ask.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <h2>One Simple Plan</h2>
+      <div class="plan">
+        <div class="price">$21/month</div>
+        <p>Two plant's every month, delivered to you're door. Less plants than you think, but more happiness!</p>
+        <p class="faint">Cancel anytime. Shipping fees may apply to some regions which we cant acommodate.</p>
+        <a class="btn" href="https://fernwick-plants.example/signup">Subscribe Now</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Get In Touch</h2>
+      <p>Me and my team would love to hear from you. Their is always someone here to help, weather you have a question about your order or just want plant advice.</p>
+      <p>Call us at (555) 555-55 or read our <a href="https://fernwick-plants.example/blog">blog</a> for tips.</p>
+      <form onsubmit="return false">
+        <input type="email" placeholder="Your email adress">
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2019 Fernwick Plant Co. All right reserved. <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Servise</a>
+  </footer>
+</body>
+</html>
