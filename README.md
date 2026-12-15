@@ -13,7 +13,7 @@ Dummy repo for testing Superflow: the GitHub App trigger, and site checks on a t
 **Grammar**
 - "your plants is our passion", "Every plant are", "Each plant come"
 - ~~"We delivers"~~ (fixed)
-- "the the door" (repeated word)
+- ~~"the the door" (repeated word)~~ (fixed)
 - "you're home", "you're door" (should be "your")
 - "our expert's", "Two plant's" (wrong apostrophes)
 - "Its that simple", "we cant" (missing apostrophes)
