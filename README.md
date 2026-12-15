@@ -11,7 +11,8 @@ Dummy repo for testing Superflow: the GitHub App trigger, and site checks on a t
 - "Welcom", "definately", "recieve", "seperate", "Replacments", "acommodate", "adress"
 
 **Grammar**
-- "your plants is our passion", "We delivers", "Every plant are", "Each plant come"
+- "your plants is our passion", "Every plant are", "Each plant come"
+- ~~"We delivers"~~ (fixed)
 - "the the door" (repeated word)
 - "you're home", "you're door" (should be "your")
 - "our expert's", "Two plant's" (wrong apostrophes)
